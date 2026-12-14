@@ -23,7 +23,7 @@
     "@hono/vite-dev-server": "^0.26.1",
     "@tailwindcss/vite": "^4.3.3",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.2",
+    "vite": "^8.3.7",
     "vitest": "^4.1.11",
     "wrangler": "^4.147.0"
   }
